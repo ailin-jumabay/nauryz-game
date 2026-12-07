@@ -2,9 +2,9 @@
 
 #Nauryz Game
 
-My game project is fully text based game, that consists from three mini games.
-Basically, Nauryz is a New Year of turkic nations, thus it has a big celebration.
-Three of my games are national games interpretation:
+My game project is fully text based game, that consists of three mini games.
+Basically, Nauryz is a New Year of turkic world, thus it has a big celebration.
+Three of my games are interpretations of national games and trivia:
   1. Qyz Quu
   2. Asyq Atu
   3. Otbasym hangman
